@@ -32,6 +32,7 @@ header {
 
 .textHeader .pagedessus {
     color: white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
 }
 
 .textHeader a:hover {
@@ -39,106 +40,3 @@ header {
 }
 
 
-.main-content {
-    flex-grow: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px 20px; 
-}
-
-
-.ticket {
-    display: flex;
-    background: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    position: relative;
-    width: 450px;
-    min-height: 180px;
-}
-
-
-.ticket-stub {
-    background: #e63946;
-    color: white;
-    padding: 20px;
-    width: 80px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-top-left-radius: 12px;
-    border-bottom-left-radius: 12px;
-    border-right: 2px dashed #ffffff; 
-}
-
-.ticket-stub .year {
-    transform: rotate(-90deg);
-    font-size: 1.8rem;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-
-.ticket-body {
-    padding: 20px 30px;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.ticket-body .subtitle {
-    margin: 0 0 5px 0;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    color: #888;
-    letter-spacing: 1px;
-}
-
-.ticket-body .title {
-    margin: 0;
-    font-size: 1.8rem;
-    color: #1d3557;
-    line-height: 1.2;
-    font-weight: 800;
-    text-transform: uppercase;
-}
-
-.ticket-body .author {
-    margin: 5px 0 15px 0;
-    font-style: italic;
-    color: #457b9d;
-}
-
-.ticket-body .footer-info {
-    font-size: 0.75rem;
-    color: #a8dadc;
-    border-top: 1px solid #f1f1f1;
-    padding-top: 10px;
-    text-transform: uppercase;
-}
-
-
-.ticket::before,
-.ticket::after {
-    content: "";
-    position: absolute;
-    width: 20px;
-    height: 20px;
-    background-color: #f3f4f6; 
-    border-radius: 50%;
-    left: 110px; 
-}
-
-.ticket::before {
-    top: -10px;
-}
-
-.ticket::after {
-    bottom: -10px;
-}
-
-.images_accueil{
-    width: 2em;
-}
